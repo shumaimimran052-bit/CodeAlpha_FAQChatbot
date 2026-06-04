@@ -1,0 +1,82 @@
+[
+  {
+    "question": "What is AI?",
+    "answer": "Artificial Intelligence (AI) is the simulation of human intelligence in machines that are programmed to think, learn, and solve problems like humans."
+  },
+  {
+    "question": "What is Machine Learning?",
+    "answer": "Machine Learning is a subset of AI where systems learn from data and improve their performance over time without being explicitly programmed."
+  },
+  {
+    "question": "What is Deep Learning?",
+    "answer": "Deep Learning is a type of Machine Learning that uses neural networks with many layers to learn patterns from large amounts of data."
+  },
+  {
+    "question": "What is a neural network?",
+    "answer": "A neural network is a computing system inspired by the human brain, made up of interconnected nodes that process information in layers."
+  },
+  {
+    "question": "What is Natural Language Processing?",
+    "answer": "NLP is a branch of AI that helps computers understand, interpret, and generate human language, used in chatbots, translation, and more."
+  },
+  {
+    "question": "What is Computer Vision?",
+    "answer": "Computer Vision is an AI field that enables machines to interpret and understand visual information from images and videos."
+  },
+  {
+    "question": "What is supervised learning?",
+    "answer": "Supervised learning is a type of ML where the model is trained on labeled data — each input has a known correct output."
+  },
+  {
+    "question": "What is unsupervised learning?",
+    "answer": "Unsupervised learning is where the model finds hidden patterns in data without labeled responses, such as clustering similar items."
+  },
+  {
+    "question": "What is reinforcement learning?",
+    "answer": "Reinforcement learning is where an agent learns to make decisions by receiving rewards or penalties based on its actions in an environment."
+  },
+  {
+    "question": "What is overfitting?",
+    "answer": "Overfitting is when a model learns the training data too well, including noise, causing poor performance on new unseen data."
+  },
+  {
+    "question": "What is a large language model?",
+    "answer": "A Large Language Model (LLM) is an AI model trained on massive text data to understand and generate human-like text, like GPT or Claude."
+  },
+  {
+    "question": "What is the difference between AI and ML?",
+    "answer": "AI is the broader concept of machines simulating intelligence. ML is a specific technique within AI that learns from data."
+  },
+  {
+    "question": "What is a dataset?",
+    "answer": "A dataset is a collection of data used to train, validate, or test a machine learning model."
+  },
+  {
+    "question": "What is a training set?",
+    "answer": "A training set is the portion of a dataset used to teach the model to recognize patterns."
+  },
+  {
+    "question": "What is accuracy in ML?",
+    "answer": "Accuracy is the percentage of correct predictions made by the model out of all predictions."
+  },
+  {
+    "question": "What is a chatbot?",
+    "answer": "A chatbot is an AI program designed to simulate conversation with human users, especially over the internet."
+  },
+  {
+    "question": "What is data science?",
+    "answer": "Data science is a field that uses scientific methods, algorithms, and systems to extract knowledge and insights from structured and unstructured data."
+  },
+  {
+    "question": "What is a recommendation system?",
+    "answer": "A recommendation system is an AI model that suggests relevant items to users based on their preferences and behavior, like Netflix or Amazon recommendations."
+  },
+  {
+    "question": "What is transfer learning?",
+    "answer": "Transfer learning is a technique where a model trained on one task is reused as the starting point for a model on a different but related task."
+  },
+  {
+    "question": "What is GPT?",
+    "answer": "GPT (Generative Pre-trained Transformer) is a large language model developed by OpenAI that can generate human-like text based on input prompts."
+  }
+]
